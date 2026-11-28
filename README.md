@@ -6,6 +6,8 @@ A small central service that sends email through Microsoft Graph, so your apps c
 
 **New to Docker? Follow the [step-by-step setup guide](docs/SETUP.md).** It covers installing Docker, filling in settings, sending a test email, everyday commands and troubleshooting.
 
+**Using it from another project?** Copy [integrations/EMAIL_SERVICE.md](integrations/EMAIL_SERVICE.md) into that project and point its `CLAUDE.md` / `AGENTS.md` at it. It tells a coding assistant how to send email through this service (env vars, endpoints, attachments, errors, and Python, JS, C#, PowerShell and curl examples).
+
 ## Setup
 
 1. In Entra ID, set up the app registration for **delegated** sending: delegated `Mail.Send` permission and **Allow public client flows = Yes** (details in [docs/SETUP.md](docs/SETUP.md#step-3-set-up-the-app-registration-in-microsoft-entra)). No client secret is needed.
